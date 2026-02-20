@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="x-ua-compatible" content="IE=edge"/>
+<title>Test results - Package plc.project.lexer</title>
+<link href="../css/base-style.css" rel="stylesheet" type="text/css"/>
+<link href="../css/style.css" rel="stylesheet" type="text/css"/>
+<script src="../js/report.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="content">
+<h1>Package plc.project.lexer</h1>
+<div class="breadcrumbs">
+<a href="../index.html">all</a> &gt; plc.project.lexer</div>
+<div id="summary">
+<table>
+<tr>
+<td>
+<div class="summaryGroup">
+<table>
+<tr>
+<td>
+<div class="infoBox" id="tests">
+<div class="counter">40</div>
+<p>tests</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="failures">
+<div class="counter">40</div>
+<p>failures</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="ignored">
+<div class="counter">0</div>
+<p>ignored</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="duration">
+<div class="counter">0.113s</div>
+<p>duration</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</td>
+<td>
+<div class="infoBox failures" id="successRate">
+<div class="percent">0%</div>
+<p>successful</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<div class="tab-container">
+<ul class="tabLinks">
+<li>
+<a href="#">Failed tests</a>
+</li>
+<li>
+<a href="#">Classes</a>
+</li>
+</ul>
+<div class="tab">
+<h2>Failed tests</h2>
+<ul class="linkList">
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testCharacter(String, String, boolean)[1]">[1] Alphabetic, 'c', true</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testCharacter(String, String, boolean)[2]">[2] Newline Escape, '\n', true</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testCharacter(String, String, boolean)[3]">[3] Unterminated, 'u, false</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testCharacter(String, String, boolean)[4]">[4] Multiple, 'abc', false</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testComment(String, String, boolean)[1]">[1] Empty, //, true</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testComment(String, String, boolean)[2]">[2] Text, //comment, true</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testDecimal(String, String, boolean)[1]">[1] Decimal, 1.0, true</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testDecimal(String, String, boolean)[2]">[2] Multiple Digits, 123.456, true</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testDecimal(String, String, boolean)[3]">[3] Exponent, 1.0e10, true</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testDecimal(String, String, boolean)[4]">[4] Trailing Decimal, 1., false</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testException(String, String, int)[1]">[1] Character Unterminated, 'u, 2</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testException(String, String, int)[2]">[2] Character Multiple, 'abc', 2</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testException(String, String, int)[3]">[3] String Invalid Escape, &quot;invalid\escape&quot;, 9</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testIdentifier(String, String, boolean)[1]">[1] Alphabetic, getName, true</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testIdentifier(String, String, boolean)[2]">[2] Alphanumeric, thelegend27, true</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testIdentifier(String, String, boolean)[3]">[3] Leading Hyphen, -five, false</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testIdentifier(String, String, boolean)[4]">[4] Leading Digit, 1fish2fish, false</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testInteger(String, String, boolean)[1]">[1] Single Digit, 1, true</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testInteger(String, String, boolean)[2]">[2] Multiple Digits, 123, true</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testInteger(String, String, boolean)[3]">[3] Exponent, 1e10, true</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testInteger(String, String, boolean)[4]">[4] Missing Exponent Digits, 1e, false</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testInteraction(String, String, List)[1]">[1] Whitespace, first second, [Token[type=IDENTIFIER, literal=first], Token[type=IDENTIFIER, literal=second]]</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testInteraction(String, String, List)[2]">[2] Identifier Leading Hyphen, -five, [Token[type=OPERATOR, literal=-], Token[type=IDENTIFIER, literal=five]]</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testInteraction(String, String, List)[3]">[3] Identifier Leading Digit, 1fish2fish, [Token[type=INTEGER, literal=1], Token[type=IDENTIFIER, literal=fish2fish]]</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testInteraction(String, String, List)[4]">[4] Integer Missing Exponent Digits, 1e, [Token[type=INTEGER, literal=1], Token[type=IDENTIFIER, literal=e]]</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testInteraction(String, String, List)[5]">[5] Decimal Missing Decimal Digits, 1., [Token[type=INTEGER, literal=1], Token[type=OPERATOR, literal=.]]</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testInteraction(String, String, List)[6]">[6] Operator Multiple Operators, &lt;=&gt;, [Token[type=OPERATOR, literal=&lt;=], Token[type=OPERATOR, literal=&gt;]]</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testOperator(String, String, boolean)[1]">[1] Character, (, true</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testOperator(String, String, boolean)[2]">[2] Comparison, &lt;=, true</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testOperator(String, String, boolean)[3]">[3] Whitespace,  , false</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testOperator(String, String, boolean)[4]">[4] Double Quote, &quot;, false</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testProgram(String, String, List)[1]">[1] Variable, LET x = 5;, [Token[type=IDENTIFIER, literal=LET], Token[type=IDENTIFIER, literal=x], Token[type=OPERATOR, literal==], Token[type=INTEGER, literal=5], Token[type=OPERATOR, literal=;]]</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testProgram(String, String, List)[2]">[2] Print Function, print(&quot;Hello, World!&quot;);, [Token[type=IDENTIFIER, literal=print], Token[type=OPERATOR, literal=(], Token[type=STRING, literal=&quot;Hello, World!&quot;], Token[type=OPERATOR, literal=)], Token[type=OPERATOR, literal=;]]</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testString(String, String, boolean)[1]">[1] Empty, &quot;&quot;, true</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testString(String, String, boolean)[2]">[2] Alphabetic, &quot;string&quot;, true</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testString(String, String, boolean)[3]">[3] Newline Escape, &quot;Hello,\nWorld&quot;, true</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testString(String, String, boolean)[4]">[4] Invalid Escape, &quot;invalid\escape&quot;, false</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testWhitespace(String, String, boolean)[1]">[1] Space,  , true</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testWhitespace(String, String, boolean)[2]">[2] Newline, 
+, true</a>
+</li>
+<li>
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>.
+<a href="../classes/plc.project.lexer.LexerTests.html#testWhitespace(String, String, boolean)[3]">[3] Multiple,     
+    , true</a>
+</li>
+</ul>
+</div>
+<div class="tab">
+<h2>Classes</h2>
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>Tests</th>
+<th>Failures</th>
+<th>Ignored</th>
+<th>Duration</th>
+<th>Success rate</th>
+</tr>
+</thead>
+<tr>
+<td class="failures">
+<a href="../classes/plc.project.lexer.LexerTests.html">LexerTests</a>
+</td>
+<td>40</td>
+<td>40</td>
+<td>0</td>
+<td>0.113s</td>
+<td class="failures">0%</td>
+</tr>
+</table>
+</div>
+</div>
+<div id="footer">
+<p>
+<div>
+<label class="hidden" id="label-for-line-wrapping-toggle" for="line-wrapping-toggle">Wrap lines
+<input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
+</label>
+</div>Generated by 
+<a href="https://www.gradle.org">Gradle 9.2.1</a> at Feb 8, 2026, 4:54:46 PM</p>
+</div>
+</div>
+</body>
+</html>
